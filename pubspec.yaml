@@ -1,0 +1,43 @@
+name: stillme
+description: "Find yourself beyond the scroll"
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+  flutter: ^3.50.0
+
+dependencies:
+  bloc: ^9.2.2
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.4
+  flutter_localizations:
+    sdk: flutter
+  get_it: ^9.3.0
+  go_router: ^18.2.1
+  intl: ^0.20.2
+  material_ui: ^1.12.0
+  meta: ^1.19.0
+  path_provider: ^2.1.7
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  bloc_lint: ^0.4.4
+  bloc_test: ^10.0.2
+  bloc_tools: ^0.1.0-dev.26
+  build_runner: ^2.17.2
+  drift_dev: ^2.36.0
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.5
+  path_provider_platform_interface: ^2.1.3
+  pigeon: ^31.1.0
+  plugin_platform_interface: ^2.1.8
+  very_good_analysis: ^11.1.0
+
+flutter:
+  generate: true
+  uses-material-design: true
