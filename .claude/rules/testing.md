@@ -122,7 +122,7 @@ Prioritize:
 - Platform boundaries.
 - Failure handling.
 
-CI enforces 100% coverage, but only for files that the tests import. A file without any test is not counted. So 100% does not prove that every file is tested.
+The project requires 100% coverage, but the measurement counts only files that the tests import. A file without any test is not counted. So 100% does not prove that every file is tested.
 
 ## 7. Before Completing a Feature
 

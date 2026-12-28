@@ -119,7 +119,7 @@ After implementation, run:
   - Claude runs the Very Good CLI MCP `test` tool. The VGV plugin hook blocks `flutter test` in the shell.
   - The MCP tool uses the `flutter` on PATH, not FVM. Before you trust its result, make sure `flutter --version` agrees with `.fvmrc`.
 
-CI requires 100% coverage of the files that the tests import.
+Keep 100% coverage of the files that the tests import (exclude `**/*.g.dart`). There is no CI pipeline yet, so these checks run only locally.
 
 Inspect the final diff. Never claim a check passed unless it was run. Report checks that could not be run.
 
@@ -131,7 +131,7 @@ Do not upgrade unrelated dependencies during feature work.
 
 ## 13. Git
 
-- Commit messages and PR titles use Conventional Commits. CI checks PR titles.
+- Commit messages and PR titles use Conventional Commits. No CI checks them yet.
 - Keep changes focused.
 - Never commit secrets or generated files.
 - Never reset, clean or delete user work without explicit permission.
