@@ -52,11 +52,11 @@ fvm flutter test --coverage
 dart run bloc_tools:bloc lint .
 ```
 
-CI runs the same checks and requires 100% coverage of the files that the tests import. Generated `*.g.dart` files are excluded from coverage.
+There is no CI pipeline yet. Run these checks before you open a pull request. Keep 100% coverage of the files that the tests import. Generated `*.g.dart` files are excluded from coverage.
 
 ## Generated code
 
-Generated files are committed, because CI does not generate them. Never edit them by hand.
+Generated files are committed, so a fresh clone builds without a code-generation step. Never edit them by hand.
 
 ```sh
 # drift database code
